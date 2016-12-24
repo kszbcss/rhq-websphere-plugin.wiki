@@ -12,7 +12,7 @@ To import the certificate from the deployment manager, use the procedure describ
 
 To import the cell certificate, schedule an operation of type _Retrieve Cell Certificate_ on the _WebSphere Connector Subsystem_ resource, as shown in the following screenshot:
 
-![http://rhq-websphere-plugin.googlecode.com/svn/wiki/retrieve-cell-cert.png](http://rhq-websphere-plugin.googlecode.com/svn/wiki/retrieve-cell-cert.png)
+![retrieve-cell-cert.png](retrieve-cell-cert.png)
 
 The connection information to be provided is similar to what needs to be entered when adding a WebSphere server to the inventory (as described in the [setup guide](SetupGuide)). If you choose RMI as protocol, enter the `BOOTSTRAP_ADDRESS` or `ORB_LISTENER_ADDRESS` of the deployment manager. If you choose SOAP, enter the `SOAP_CONNECTOR_ADDRESS`. Note that no alias for the certificate needs to be specified; the plug-in automatically generates the alias by prepending `cell:` to the cell name.
 
@@ -20,6 +20,6 @@ The connection information to be provided is similar to what needs to be entered
 
 As explained above, once the cell certificate has been imported, the server certificate of the deployment manager is no longer needed and can be removed. To do this, schedule an operation of type _Remove Certificate_ on the _WebSphere Connector Subsystem_ resource, as shown in the following screenshot:
 
-![http://rhq-websphere-plugin.googlecode.com/svn/wiki/remove-cert.png](http://rhq-websphere-plugin.googlecode.com/svn/wiki/remove-cert.png)
+![remove-cert.png](remove-cert.png)
 
 Make sure to use the same alias as the one chosen in the first step above. Note that you can at any moment inspect the content of the trust store using the _List Certificate_ operation.

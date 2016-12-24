@@ -57,15 +57,15 @@ To leverage all features of the plug-in, it is recommended to apply the followin
 
 If RHQ agents are colocated with WebSphere instances, then these WebSphere instances should have been detected automatically and appear in the auto-discovery queue, as shown in the following screenshot:
 
-![http://rhq-websphere-plugin.googlecode.com/svn/wiki/auto-discovery.png](http://rhq-websphere-plugin.googlecode.com/svn/wiki/auto-discovery.png)
+![auto-discovery.png](auto-discovery.png)
 
 Select the servers to add to the inventory and click _Import_. Note that you may still need to adjust the connection properties to establish the connection to the newly imported server, in particular if security is enabled. The connection properties can be modified in the tab shown in the following screenshot (see below for the meaning of the various properties):
 
-![http://rhq-websphere-plugin.googlecode.com/svn/wiki/inventory-connection-props.png](http://rhq-websphere-plugin.googlecode.com/svn/wiki/inventory-connection-props.png)
+![inventory-connection-props.png](inventory-connection-props.png)
 
 If you want to monitor WebSphere instances remotely, then you need to [add them manually](https://docs.jboss.org/author/display/RHQ/Inventory#Inventory-Manualdiscovery). The resource type is _WebSphere Server_. The following screenshots shows the connection properties to enter:
 
-![http://rhq-websphere-plugin.googlecode.com/svn/wiki/manual-add.png](http://rhq-websphere-plugin.googlecode.com/svn/wiki/manual-add.png)
+![manual-add.png](manual-add.png)
 
 Most of the properties correspond to the parameters that are also needed when connecting to a WebSphere instance with wsadmin. If you are unsure about the protocol, use RMI. The port number depends on the chosen protocol. It can be determined from the WebSphere configuration as follows:
 

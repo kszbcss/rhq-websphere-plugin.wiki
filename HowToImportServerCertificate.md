@@ -8,12 +8,12 @@ The RHQ WebSphere plug-in is able to retrieve a certificate by connecting to any
 
 The port numbers can easily be determined using the admin console, as shown in the following screenshot:
 
-![http://rhq-websphere-plugin.googlecode.com/svn/wiki/websphere-ssl-ports.png](http://rhq-websphere-plugin.googlecode.com/svn/wiki/websphere-ssl-ports.png)
+![websphere-ssl-ports.png](websphere-ssl-ports.png)
 
 # Importing the certificate into the trust store #
 
 After determining an SSL port of the WebSphere instance, schedule an operation of type _Retrieve Certificate From Port_ on the _WebSphere Connector Subsystem_ resource (located under _RHQ Agent_), as shown in the following screenshot:
 
-![http://rhq-websphere-plugin.googlecode.com/svn/wiki/retrieve-cert-from-port.png](http://rhq-websphere-plugin.googlecode.com/svn/wiki/retrieve-cert-from-port.png)
+![retrieve-cert-from-port.png](retrieve-cert-from-port.png)
 
 Note that the alias is an arbitrary identifier that identifies the certificate after import into the trust store. It is strongly recommended to define a consistent naming convention (appropriate for the given WebSphere topology) to choose the aliases for the imported certificates. This makes it easier to manage the certificates later.

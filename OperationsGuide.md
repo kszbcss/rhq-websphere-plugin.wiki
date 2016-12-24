@@ -10,7 +10,7 @@ To be able to efficiently monitor WebSphere servers that are cluster members, yo
 
 If you choose to create the groups manually, make sure that they are configured as containing compatible resources (of type _WebSphere Server_) and that the recursive option is enabled:
 
-![http://rhq-websphere-plugin.googlecode.com/svn/wiki/create-cluster-group.png](http://rhq-websphere-plugin.googlecode.com/svn/wiki/create-cluster-group.png)
+![create-cluster-group.png](create-cluster-group.png)
 
 If you choose to configure a Dynagroup definition to let RHQ create the groups automatically, use the following expression:
 
@@ -30,7 +30,7 @@ The `clusterKey` is constructed from the cell and cluster name. If your WebSpher
 
 For every data source that is configured with the DB2 JDBC driver, the RHQ WebSphere plug-in creates an additional _DB2 Monitor_ resource as a child of that data source. That resource is used to directly monitor the availability of the database and to collect metrics from DB2, without going through the application server. By default (starting with version 1.1.0) the plug-in connects to the database with the credentials found in the data source configuration.
 
-![http://rhq-websphere-plugin.googlecode.com/svn/wiki/db2-monitor-in-tree.png](http://rhq-websphere-plugin.googlecode.com/svn/wiki/db2-monitor-in-tree.png)
+![db2-monitor-in-tree.png](db2-monitor-in-tree.png)
 
 By default the plug-in only checks the availability of the database and collects traits identifying the current primary and alternate servers (which is useful for DB2 instances that use ACR). Advanced metrics can be enabled, but this requires additional configuration as described in the next section.
 
@@ -51,10 +51,10 @@ Note that the binary distribution contains a wsadmin script called `client_progr
 
 The monitoring user can be set manually by changing the connection settings of the _DB2 Monitor_ resource:
 
-![http://rhq-websphere-plugin.googlecode.com/svn/wiki/db2-monitor-connection-settings.png](http://rhq-websphere-plugin.googlecode.com/svn/wiki/db2-monitor-connection-settings.png)
+![db2-monitor-connection-settings.png](db2-monitor-connection-settings.png)
 
 In large WebSphere topologies, configuring the monitoring user manually may not be practical. Starting with version 1.1.0 the plug-in offers the possibility to automate that configuration. To use this feature, log in as administrator, open the configuration of the _WebSphere Application Server_ server plugin and define a set of rules that determine which monitor user to configure depending on the DB2 instance and/or database:
 
-![http://rhq-websphere-plugin.googlecode.com/svn/wiki/db2-monitor-autoconfig.png](http://rhq-websphere-plugin.googlecode.com/svn/wiki/db2-monitor-autoconfig.png)
+![db2-monitor-autoconfig.png](db2-monitor-autoconfig.png)
 
 By default, the job that updates the monitor users runs every 15 minutes. This can be changed in the _Scheduled Jobs_ section of the plug-in configuration.

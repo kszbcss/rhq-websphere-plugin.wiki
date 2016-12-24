@@ -1,6 +1,6 @@
 Monitoring view of a WebShere cluster with two members:
 
-![http://rhq-websphere-plugin.googlecode.com/svn/wiki/screenshots/cluster.png](http://rhq-websphere-plugin.googlecode.com/svn/wiki/screenshots/cluster.png)
+![screenshots/cluster.png](screenshots/cluster.png)
 
 
 ---
@@ -8,7 +8,7 @@ Monitoring view of a WebShere cluster with two members:
 
 Statistics collected from a DB2 instance. The graphs show metrics retrieved from DB2 and aggregated over all connections belonging to a given instance of a JDBC data source configured in WebSphere:
 
-![http://rhq-websphere-plugin.googlecode.com/svn/wiki/screenshots/db2monitor.png](http://rhq-websphere-plugin.googlecode.com/svn/wiki/screenshots/db2monitor.png)
+![screenshots/db2monitor.png](screenshots/db2monitor.png)
 
 
 ---
@@ -16,7 +16,7 @@ Statistics collected from a DB2 instance. The graphs show metrics retrieved from
 
 Scheduling a restart of a WebSphere server using RHQ:
 
-![http://rhq-websphere-plugin.googlecode.com/svn/wiki/screenshots/schedule-restart.png](http://rhq-websphere-plugin.googlecode.com/svn/wiki/screenshots/schedule-restart.png)
+![screenshots/schedule-restart.png](screenshots/schedule-restart.png)
 
 
 ---
@@ -24,4 +24,4 @@ Scheduling a restart of a WebSphere server using RHQ:
 
 Visualizing the effect of class loader leaks (caused by frequent application redeployment) on heap usage. The view combines metrics from different resources: the number of leaked application class loaders, the time spent in garbage collection and the average heap usage:
 
-![http://rhq-websphere-plugin.googlecode.com/svn/wiki/screenshots/classloader-leaks.png](http://rhq-websphere-plugin.googlecode.com/svn/wiki/screenshots/classloader-leaks.png)
+![screenshots/classloader-leaks.png](screenshots/classloader-leaks.png)
