@@ -1,3 +1,3 @@
-Binaries are hosted on [bintray](https://bintray.com/kszbcss/generic/rhq-websphere-plugin/view)
+Binaries are hosted on [GitHub releases](https://github.com/kszbcss/rhq-websphere-plugin/releases/)
 
-The latest version can be downloaded here: [ ![Download](https://api.bintray.com/packages/kszbcss/generic/rhq-websphere-plugin/images/download.svg) ](https://bintray.com/kszbcss/generic/rhq-websphere-plugin/_latestVersion)
+The latest version can be downloaded [here](https://github.com/kszbcss/rhq-websphere-plugin/releases/latest)
